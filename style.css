@@ -1,0 +1,177 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Paleta personalizada */
+:root {
+  --azul: #9ac1f0;
+  --verde: #72fa93;
+  --limão: #a0e548;
+  --laranja: #e45f2b;
+  --amarelo: #f6c445;
+  --preto: #111;
+  --vermelho-escuro: #8b0000;
+}
+
+/* Container padrão */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: var(--vermelho-escuro);
+}
+
+#navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+#navbar a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+#navbar a:hover {
+  color: var(--laranja);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Hero */
+.hero {
+  background: #000;
+  color: #fff;
+  padding: 100px 0 60px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+}
+
+.cta-button {
+  background: var(--laranja);
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  text-decoration: none;
+  margin-top: 20px;
+  display: inline-block;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.cta-button:hover {
+  background: var(--vermelho-escuro);
+}
+
+/* Seções */
+section {
+  padding: 60px 0;
+}
+
+.sobre, .faq, .contato, .depoimentos, .destaques {
+  background: #fff;
+}
+
+.servico {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.depoimento {
+  margin-bottom: 20px;
+}
+
+/* FAQ */
+details {
+  margin-bottom: 15px;
+}
+
+details summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Formulário */
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+form button {
+  padding: 10px 20px;
+  background: var(--vermelho-escuro);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer a {
+  color: var(--amarelo);
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  #navbar ul {
+    display: none;
+    flex-direction: column;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 24px;
+    cursor: pointer;
+  }
+
+  #navbar.active ul {
+    display: flex;
+    background: #fff;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    left: 0;
+    padding: 20px;
+  }
+}
